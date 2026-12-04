@@ -42,7 +42,7 @@ excel/bronings_investigation.xlsx        Investigation workbook: summary, DNA by
                                          DQ scores, and the five source datasets
 sql/bronings_sql_scripts.sql            12 SQL investigation scripts (Phase 4)
 snowflake/snowflake_setup_queries.sql    Database, schema, table DDL and verification queries
-powerbi/bronings_dashboard.xlsx/.pdf/.png  Executive dashboard (Excel/PDF/PNG evidence)
+powerbi/bronings-phase6-dashboard.xlsx/.pdf/.png  Executive dashboard (Excel/PDF/PNG evidence)
 powerbi/bronings-phase6-measures.md     DAX measures and definitions
 tableau/tableau_public_url.txt          Tableau Public profile link
 python/bronings_automation.ipynb        Python automation notebook (DNA, RTT, DQ scoring)
@@ -51,7 +51,9 @@ presentation/bronings_board_presentation.pptx  12-slide executive board presenta
 
 ## Dashboard screenshots
 
-Screenshots of the executive dashboard are in `powerbi/` (`bronings-phase6-dashboard.png` and `bronings-phase6-dashboard.pdf`).
+![Executive dashboard — Bronings University Hospital Group](powerbi/bronings-phase6-dashboard.png)
+
+The full dashboard is in `powerbi/` (`bronings-phase6-dashboard.xlsx`, `bronings-phase6-dashboard.pdf` and `bronings-phase6-dashboard.png`).
 
 ## Notes on file formats
 
@@ -74,6 +76,6 @@ The datasets are simulated training data supplied by SortNext; figures in this p
 
 ## Contact
 
-- GitHub: [github.com/Wajuola177](https://github.com/Wajuola177)
+- GitHub: [github.com/Olanrewaju17-wq](https://github.com/Olanrewaju17-wq) — repository: [bronings-hospital-analytics-portfolio](https://github.com/Olanrewaju17-wq/bronings-hospital-analytics-portfolio)
 - Tableau Public: [public.tableau.com/app/profile/olanrewaju.isawumi](https://public.tableau.com/app/profile/olanrewaju.isawumi)
 - LinkedIn: [linkedin.com/in/olanrewaju-matthew-isawumi-cdmp-458385391](https://linkedin.com/in/olanrewaju-matthew-isawumi-cdmp-458385391)
